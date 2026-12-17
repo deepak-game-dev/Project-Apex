@@ -1,0 +1,22 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "VehicleWheel.h"
+#include "ProjectApexWheelRear.generated.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+UCLASS()
+class UProjectApexWheelRear : public UVehicleWheel
+{
+	GENERATED_BODY()
+
+public:
+	UProjectApexWheelRear();
+};
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
