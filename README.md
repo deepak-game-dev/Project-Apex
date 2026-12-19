@@ -8,10 +8,10 @@ A single-player AI racing game prototype built in Unreal Engine. The player race
 
 ## Screenshots
 
-| | | |
-|---|---|---|
-| ![Race countdown](Screenshots/race-countdown.png) | ![Race win screen](Screenshots/race-win.png) | ![Race lose screen](Screenshots/race-lose.png) |
-| Race countdown | Race win screen | Race lose screen |
+| | |
+|---|---|
+| ![Race win screen](screenshots/projectapex_race_win.png) | ![Race lose screen](screenshots/projectapex_race_lose.png) |
+| Race win screen | Race lose screen |
 
 ## Gameplay
 
@@ -65,4 +65,25 @@ Most of the gameplay logic is built with Blueprint visual scripting on top of a 
 
 ## Scope
 
-A focused single-player prototype with one player vehicle and one AI opponent. Multiplayer, advanced racing simulation and additional
+A focused single-player prototype with one player vehicle and one AI opponent. Multiplayer, advanced racing simulation and additional game modes are outside the current scope.
+
+## Building
+
+Requirements: Unreal Engine with C++ support, and Visual Studio with the "Game development with C++" workload.
+
+1. Clone the repository.
+2. Right-click the `.uproject` file and choose **Generate Visual Studio project files**.
+3. Open the generated `.sln` file and build the project in the **Development Editor** configuration.
+4. Open the `.uproject` file and press Play.
+
+> Note: this repository contains the C++ source, project configuration and documentation. Blueprint and level assets are not included because of their size.
+
+## Credits
+
+Built on Epic's Vehicle Advanced template, which provides the vehicle foundation.
+
+## Links
+
+- Portfolio: https://deepak-game-dev.github.io
+- YouTube channel: https://www.youtube.com/@DeepakGameDev
+- LinkedIn: https://www.linkedin.com/in/deepak-game-dev/
