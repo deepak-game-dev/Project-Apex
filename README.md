@@ -10,7 +10,7 @@ A single-player AI racing game prototype built in Unreal Engine. The player race
 
 | | |
 |---|---|
-| ![Race win screen](screenshots/projectapex_race_win.png) | ![Race lose screen](screenshots/projectapex_race_lose.png) |
+| ![Race win screen](Screenshots/projectapex%20race%20win.png) | ![Race lose screen](Screenshots/projectapex%20race%20lose.png) |
 | Race win screen | Race lose screen |
 
 ## Gameplay
